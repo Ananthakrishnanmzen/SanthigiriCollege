@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+=======
 # Logs
 logs
 *.log
@@ -7,10 +9,14 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+>>>>>>> ed03253bf9aa9482a973e1109c17f6d6452cdfc0
 node_modules
 dist
 dist-ssr
 *.local
+<<<<<<< HEAD
+.DS_Store
+=======
 
 # Editor directories and files
 .vscode/*
@@ -22,3 +28,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+>>>>>>> ed03253bf9aa9482a973e1109c17f6d6452cdfc0
